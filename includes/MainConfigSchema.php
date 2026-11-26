@@ -117,7 +117,7 @@ use Wikimedia\ObjectCache\MemcachedPhpBagOStuff;
  * - type: identifies the allowed value type or types. In addition to JSON Schema types,
  *         PHPDoc style type definitions are supported for convenience.
  *         Note that 'array' must not be used for associative arrays.
- *         To avoid confusion, use 'list' for sequential arrays and 'map' for associative arrays
+ *         To avoid confusion, use 'list' for seuential arrays and 'map' for associative arrays
  *         with uniform values. The 'object' type should be used for structures that have a known
  *         set of meaningful properties, especially if each property may have a different kind
  *         of value.
